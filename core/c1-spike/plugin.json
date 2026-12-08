@@ -1,0 +1,10 @@
+{
+  "name": "c1-spike",
+  "kind": "feature",
+  "symbol": "FEATURE_c1spike",
+  "sources": ["c1spike.c"],
+  "loadable": true,
+  "claims": [],
+  "author": "op1-patterns (P2 spike, not for release)",
+  "version": "1"
+}

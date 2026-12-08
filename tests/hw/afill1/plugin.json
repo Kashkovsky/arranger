@@ -1,0 +1,11 @@
+{
+  "name": "afill1",
+  "kind": "feature",
+  "symbol": "FEATURE_afill1",
+  "loadable": true,
+  "sources": ["afill1.c"],
+  "bigbuf": "afill1_buf",
+  "claims": [],
+  "author": "op1-patterns (R24 and S21 hardware test helper, not for release)",
+  "version": "1"
+}

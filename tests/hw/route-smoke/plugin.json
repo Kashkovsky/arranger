@@ -1,0 +1,11 @@
+{
+  "name": "route-smoke",
+  "kind": "feature",
+  "symbol": "FEATURE_routesmoke",
+  "sources": ["route-smoke.c", "route.c"],
+  "cflags": ["-fno-tree-loop-distribute-patterns"],
+  "loadable": true,
+  "claims": [],
+  "author": "op1-patterns (P5 routing smoke test, not for release)",
+  "version": "1"
+}

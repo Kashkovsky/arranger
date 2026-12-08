@@ -1,0 +1,15 @@
+{
+  "name": "arranger",
+  "kind": "feature",
+  "symbol": "FEATURE_arranger",
+  "loadable": true,
+  "order": 0,
+  "sequencer": true,
+  "sources": ["arranger.c", "model.c", "engine.c", "record.c", "route.c", "store.c", "clock.c"],
+  "cflags": ["-fno-tree-loop-distribute-patterns"],
+  "screen": { "svg": "arranger.svg", "symbol": "SCREEN_arranger" },
+  "bigbuf": "arranger_buf",
+  "claims": [],
+  "author": "op1-patterns",
+  "version": "0.7"
+}

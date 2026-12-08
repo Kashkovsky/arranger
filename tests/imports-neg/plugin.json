@@ -1,0 +1,17 @@
+{
+  "name": "imports-neg",
+  "kind": "synth",
+  "order": 0,
+  "symbol": "ENGINE_imports_neg",
+  "sources": [
+    "imports-neg.c"
+  ],
+  "defaults": [
+    4000,
+    12000,
+    6000,
+    24000
+  ],
+  "loadable": true,
+  "claims": []
+}

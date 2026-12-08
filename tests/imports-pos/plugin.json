@@ -1,0 +1,17 @@
+{
+  "name": "imports-pos",
+  "kind": "synth",
+  "order": 0,
+  "symbol": "ENGINE_imports_pos",
+  "sources": [
+    "imports-pos.c"
+  ],
+  "defaults": [
+    4000,
+    12000,
+    6000,
+    24000
+  ],
+  "loadable": true,
+  "claims": []
+}
